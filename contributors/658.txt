@@ -1,0 +1,7 @@
+Name: OMM PRIYANSHU PATI
+College: C.V.Raman Global University
+Roll Number: 658
+Branch: CSE(Ai-Ml)
+Year: 2026
+GitHub Username: mandalaohmcreates
+One Line About Yourself: Crafting intuitive UI/UX and sleek frontends by day, training ML models by night.
